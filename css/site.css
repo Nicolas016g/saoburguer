@@ -86,9 +86,9 @@ h1, h2, h3 { font-family: Fraunces, serif; font-weight: 560; }
   font-size: 1.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  box-shadow: 0 7px 0 #c47a08, 0 14px 24px rgba(0, 0, 0, 0.28);
+  box-shadow: 0 10px 24px rgba(196, 122, 8, 0.35);
 }
-.bar .pedir:hover { transform: translateY(-2px); }
+.bar .pedir:hover { transform: translateY(-2px); box-shadow: 0 16px 28px rgba(196, 122, 8, 0.42); }
 
 .sheet[hidden], .top[hidden] { display: none !important; }
 .sheet {
@@ -185,7 +185,7 @@ h1, h2, h3 { font-family: Fraunces, serif; font-weight: 560; }
   overflow: hidden;
   background: var(--ink);
 }
-.hero-photo img { width: 100%; height: 62vw; max-height: 520px; object-fit: cover; object-position: center; }
+.hero-photo img { width: 100%; height: 48vw; max-height: 420px; object-fit: cover; object-position: center; }
 .hero-photo figcaption {
   position: absolute;
   left: 14px;
@@ -267,7 +267,7 @@ h2 { margin: 6px 0 0; font-style: italic; font-size: clamp(2.1rem, 6vw, 4rem); l
 .prev { left: 10px; }
 .next { right: 10px; }
 .dots { display: flex; gap: 8px; justify-content: center; margin-top: 14px; }
-.dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; background: #c8b8a8; cursor: pointer; transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1), background 0.45s ease; }
+.dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 99px; background: rgba(44, 20, 12, 0.22); cursor: pointer; transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1), background 0.45s ease; }
 .dots .is-on { width: 26px; background: var(--ketchup); }
 
 .name-grid, .grid { display: grid; gap: 18px; }
@@ -362,7 +362,7 @@ h2 { margin: 6px 0 0; font-style: italic; font-size: clamp(2.1rem, 6vw, 4rem); l
 }
 .top {
   position: fixed;
-  left: 16px;
+  right: 16px;
   bottom: 140px;
   z-index: 8;
   width: 48px;
@@ -374,14 +374,14 @@ h2 { margin: 6px 0 0; font-style: italic; font-size: clamp(2.1rem, 6vw, 4rem); l
   cursor: pointer;
 }
 .float-wa {
+  display: grid;
   position: fixed;
-  left: 16px;
+  right: 16px;
   bottom: 80px;
   z-index: 8;
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  display: grid;
   place-items: center;
   background: #1f8f4e;
   color: #fff;
@@ -450,7 +450,7 @@ h2 { margin: 6px 0 0; font-style: italic; font-size: clamp(2.1rem, 6vw, 4rem); l
   .visit-grid { grid-template-columns: 1.2fr 0.8fr; align-items: end; }
   .foot { padding-bottom: 36px; }
   .dock { display: none; }
-  .float-wa { left: auto; right: 16px; bottom: 24px; }
+  .float-wa { display: grid; left: auto; right: 16px; bottom: 24px; }
   .top { left: auto; right: 16px; bottom: 88px; }
 }
 @media (min-width: 980px) and (max-width: 1180px) {
@@ -501,14 +501,14 @@ h2 { margin: 6px 0 0; font-style: italic; font-size: clamp(2.1rem, 6vw, 4rem); l
 }
 @media (hover: hover) and (pointer: fine) {
   body.fine, body.fine a, body.fine button { cursor: none; }
-  .btn:hover, .menu:hover, .sheet-close:hover, .dock:hover, .nav-btn:hover, .top:hover { transform: translateY(-3px); }
-  .bar .pedir:hover { transform: translateY(-3px); }
-  .logo:hover img { transform: scale(1.04); }
+  .btn:hover, .menu:hover, .sheet-close:hover, .dock:hover, .nav-btn:hover, .top:hover, .float-wa:hover { transform: translateY(-2px); }
+  .bar .pedir:hover { transform: translateY(-2px); }
+  .logo:hover img { transform: scale(1.03); }
   .side a:not(.btn):hover::after { transform: scaleX(1); }
-  .sheet a:hover { color: var(--bun); padding-left: 10px; }
+  .sheet a:hover { color: var(--bun); padding-left: 8px; }
   .text-link:hover { color: #fff; }
-  .card:hover, .name-card:hover { transform: translateY(-6px); box-shadow: 0 18px 40px rgba(44, 20, 12, 0.12); }
-  .card:hover img, .name-card:hover img, .hero-photo:hover img { transform: scale(1.045); }
+  .card:hover, .name-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(44, 20, 12, 0.1); }
+  .card:hover img, .name-card:hover img, .hero-photo:hover img { transform: scale(1.03); }
   .card, .name-card { transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.55s ease; }
 }
 @media (prefers-reduced-motion: reduce) {
