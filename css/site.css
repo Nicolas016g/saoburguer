@@ -391,6 +391,9 @@ h2 { margin: 6px 0 0; font-style: italic; font-size: clamp(2.1rem, 6vw, 4rem); l
 }
 :focus-visible { outline: 2px solid var(--ketchup); outline-offset: 3px; }
 
+@media (max-width: 979px) {
+  .float-wa { display: none; }
+}
 @media (max-width: 380px) {
   .logo img { width: 118px; height: 62px; }
   :root { --header: 84px; }
